@@ -19,29 +19,29 @@ Descrição do Projeto: O projeto "CARTÓRIO" foi desenvolvido no âmbito do cur
 **Pré-requisitos**:
 
 * Sistema operacional: Windows, Linux ou macOS.
-* Compilador C (por exemplo, GCC).
+* Compilador C (por exemplo, GCC & Dev-C++).
 * PHP instalado (se aplicável).
 
 **Passos para Instalação**:
 
  - Clone o Repositório:
 
-`bash`
-
-`git clone https://github.com/lucasouzadev/Catorio_EBAC_2025.git`
-`cd Catorio_EBAC_2025`
+```bash
+git clone https://github.com/lucasouzadev/Catorio_EBAC_2025.git
+cd Catorio_EBAC_2025
+```
 
  - Compile o Código:
 
-`bash`
-
-`gcc -o cartorio main.c`
+```bash
+gcc -o cartorio main.c
+```
 
  - Execute o Programa:
 
-`bash`
-
-`./cartorio`
+```bash
+./cartorio
+```
 
 ***
 
@@ -49,11 +49,11 @@ Descrição do Projeto: O projeto "CARTÓRIO" foi desenvolvido no âmbito do cur
 
 **Menu Principal: Ao executar o programa, você verá o seguinte menu**:
 
-`1. Cadastrar Usuário`
-`2. Consultar Usuário`
-`3. Editar Usuário`
-`4. Excluir Usuário`
-`5. Sair`
+> 1. Cadastrar Usuário
+> 2. Consultar Usuário
+> 3. Editar Usuário
+> 4. Excluir Usuário
+> 5. Sair
 
  - Instruções:
 
@@ -69,17 +69,17 @@ Descrição do Projeto: O projeto "CARTÓRIO" foi desenvolvido no âmbito do cur
 
 **O projeto está organizado da seguinte forma**:
 
-css
-
-`Catorio_EBAC_2025/`
-`├── .github/`
-`│   └── workflows/`
-`│       └── c-cpp.yml`
-`├── ilustração/`
-`│   └── diagramas.png`
-`├── main.c`
-`├── README.md`
-`└── LICENSE`
+```bash
+Catorio_EBAC_2025/
+├── .github/
+│   └── workflows/
+│       └── c-cpp.yml
+├── ilustração/
+│   └── diagramas.png
+├── main.c
+├── README.md
+└── LICENSE
+```
 
 * .github/workflows/c-cpp.yml: Configuração para integração contínua com GitHub Actions.
 * ilustração/diagramas.png: Diagramas ilustrativos do projeto.
@@ -94,21 +94,21 @@ css
 1. Faça um Fork do Repositório.
 2. Crie uma Branch para sua Feature:
 
-`bash`
-
-`git checkout -b minha-feature`
+```bash
+git checkout -b minha-feature
+```
 
 3. Faça Commit das Suas Alterações:
 
-`bash`
-
-`git commit -m 'Adiciona minha nova feature'`
+```bash
+git commit -m 'Adiciona minha nova feature'
+```
 
 4. Envie para o Repositório Remoto:
 
-`bash`
-
-`git push origin minha-feature`
+```bash
+git push origin minha-feature
+```
 
 5. Abra um Pull Request.
 

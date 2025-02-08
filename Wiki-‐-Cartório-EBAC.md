@@ -18,7 +18,7 @@ Descrição do Projeto: O projeto "CARTÓRIO" foi desenvolvido no âmbito do cur
 
 **Pré-requisitos**:
 
-* Sistema operacional: Windows, Linux ou macOS.
+* Sistema operacional: Windows.
 * Compilador C (por exemplo, GCC & Dev-C++).
 * PHP instalado (se aplicável).
 
@@ -34,7 +34,7 @@ cd Catorio_EBAC_2025
  - Compile o Código:
 
 ```bash
-gcc -o cartorio main.c
+gcc -o cartorio Main/cartorio_.c
 ```
 
  - Execute o Programa:
@@ -75,15 +75,19 @@ Catorio_EBAC_2025/
 │   └── workflows/
 │       └── c-cpp.yml
 ├── ilustração/
-│   └── diagramas.png
-├── main.c
+│   └── menu.png
+│   └── consulta.png
+│   └── delete.png
+│   └── registro.png
+├── Main/
+│   └── cartorio_.c
 ├── README.md
 └── LICENSE
 ```
 
 * .github/workflows/c-cpp.yml: Configuração para integração contínua com GitHub Actions.
-* ilustração/diagramas.png: Diagramas ilustrativos do projeto.
-* main.c: Código-fonte principal do programa.
+* ilustração/: Diagramas ilustrativos do projeto.
+* cartorio_.c: Código-fonte principal do programa.
 * README.md: Descrição geral do projeto.
 * LICENSE: Informações sobre a licença do projeto.
 
